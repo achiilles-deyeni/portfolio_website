@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
   documentGrid.innerHTML = window.brahmamDocuments.map((document) => {
     const available = Boolean(document.path);
     const actions = available
-      ? `<a href="${document.path}" target="_blank" rel="noopener noreferrer">View document ↗</a><a class="download" href="${document.path}" download>Download PDF ↓</a>`
+      ? `<a href="${document.path}" target="_blank" rel="noopener noreferrer">View document ↗</a><a class="download" href="${document.path}" download="${document.downloadName || ""}">Download PDF ↓</a>`
       : `<span class="unavailable">In preparation</span>`;
     return `<article class="document-card reveal"><div class="document-icon" aria-hidden="true">${document.icon}</div>
       <div class="document-content"><p class="card-kicker">${document.type}</p><h3>${document.title}</h3><p>${document.description}</p>
