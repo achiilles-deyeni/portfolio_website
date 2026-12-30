@@ -19,6 +19,7 @@ html {
   border-radius: 20px;
 }
 
+
 .logo {
   text-transform: uppercase;
   padding-left: 5%;
@@ -43,7 +44,6 @@ html {
   position: relative;
   display: flex;
   align-items: center;
-  justify-content: center;
 }
 
 .headline {
@@ -51,11 +51,19 @@ html {
   margin: 10px;
   max-width: 480px;
   padding: 5px;
-  text-align: center;
+  text-align: justify;
 }
 
 .headline p {
   font-size: 1.5rem;
+}
+
+.hero-img {
+  width: 100%;
+  margin-top: 20%;
+  height: auto;
+  position: absolute;
+  border-radius: 20px;
 }
 
 /* About Section */
