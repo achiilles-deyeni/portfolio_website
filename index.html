@@ -48,37 +48,46 @@
   <body>
     <!-- Navigation Bar -->
     <nav class="navbar bg-light fixed-top">
-        <a class="logo navbar-brand" href="#">Achilles Deyeni</a>
-            <ul class="navbar">
-              <div class="nav-links">
-              <li class="nav-item">
-                <a
-                  class="nav-link active links"
-                  aria-current="page"
-                  href="#hero-section"
-                  >Home</a
-                >
-              </li>
-              <li >
-                <a class="nav-link" href="#About">About Me</a>
-              </li>
-              <li>
-                <a class="nav-link" href="#skills">Skills</a>
-              </li>
-              <li >
-                <a class="nav-link" href="#Projects">Projects</a>
-              </li>
-              <li>
-                <a class="nav-link" href="#Hobbies">Hobbies</a>
-              </li>
-              <li >
-                <a class="nav-link" href="#cta">Socials</a>
-              </li>
-              <li>
-                <a class="nav-link" href="assets/documents/Achilles%20Deyeni%20CV.pdf" download="Achilles_Deyeni_CV.pdf">My CV</a>
-              </li>
-              </div>
-            </ul>
+      <a class="logo navbar-brand" href="#hero-section">Achilles Deyeni</a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-controls="nav-links"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li class="nav-item">
+          <a
+            class="nav-link active links"
+            aria-current="page"
+            href="#hero-section"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a class="nav-link" href="#About">About Me</a>
+        </li>
+        <li>
+          <a class="nav-link" href="#skills">Skills</a>
+        </li>
+        <li>
+          <a class="nav-link" href="#Projects">Projects</a>
+        </li>
+        <li>
+          <a class="nav-link" href="#Hobbies">Hobbies</a>
+        </li>
+        <li>
+          <a class="nav-link" href="#cta">Socials</a>
+        </li>
+        <li>
+          <a class="nav-link" href="assets/documents/Achilles%20Deyeni%20CV.pdf" download="Achilles_Deyeni_CV.pdf">My CV</a>
+        </li>
+      </ul>
     </nav>
 
     <!-- Hero section -->
@@ -111,6 +120,46 @@
         </div>
       </div>
     </section>
+    <section id="Leadership" data-aos="fade-up">
+  <h2>Leadership & Experience</h2>
+
+  <div class="role-list">
+        <details class="role">
+      <summary>
+        <i class="fa-solid fa-robot role-icon" aria-hidden="true"></i>
+        <span class="role-title">Chairperson, IEEE UMaT SB</span>
+        <span class="role-period">October, 2026 – Present</span>
+      </summary>
+      <p class="role-desc">[What you did and achieved.]</p>
+    </details>
+    <details class="role">
+      <summary>
+        <i class="fa-solid fa-robot role-icon" aria-hidden="true"></i>
+        <span class="role-title">President, Aaenics Robotics Club</span>
+        <span class="role-period">January, 2026 – October, 2026</span>
+      </summary>
+      <p class="role-desc">[What you did and achieved.]</p>
+    </details>
+
+    <details class="role">
+      <summary>
+        <i class="fa-solid fa-chalkboard-user role-icon" aria-hidden="true"></i>
+        <span class="role-title">Tutor, Aaenics UMaT</span>
+        <span class="role-period">January, 2024 – October, 2026</span>
+      </summary>
+      <p class="role-desc">[What you taught, to how many people, and the outcome.]</p>
+    </details>
+
+    <details class="role">
+      <summary>
+        <i class="fa-solid fa-users role-icon" aria-hidden="true"></i>
+        <span class="role-title">Deputy Organizer, Aaenics Robotics Club</span>
+        <span class="role-period">January, 2025 – October, 2025</span>
+      </summary>
+      <p class="role-desc">[What you did and achieved.]</p>
+    </details>
+  </div>
+</section>
     <section
       id="skills-projects"
       class="row"
@@ -291,7 +340,6 @@
         class="col-lg-4 bg-light random d-flex align-items-center justify-content-center position-relative"
         data-aos="fade-left"
         data-aos-delay="200"
-        style="min-height: 350px; height: 100%"
       >
         <div
           id="hobby-carousel"
